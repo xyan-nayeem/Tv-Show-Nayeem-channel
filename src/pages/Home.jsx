@@ -52,7 +52,7 @@ const Home = () => {
   return (
     <div className="relative min-h-screen bg-black text-white font-sans overflow-x-hidden selection:bg-indigo-500/30">
       <Helmet>
-        <title>Xyan Nayeem | Pro Live Streaming</title>
+        <title>Xyan Nayeemm | Pro Live Streaming</title>
       </Helmet>
       <div className="fixed top-0 left-1/2 -translate-x-1/2 w-200 h-125 bg-indigo-600/20 rounded-full blur-[120px] pointer-events-none -z-10"></div>
       <main className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-10">
